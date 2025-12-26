@@ -1,15 +1,15 @@
 [package]
-name = "epub-splitter"
+name = "epub-chapter-splitter"
 version = "0.1.0"
 edition = "2021"
 description = "Split EPUB files into individual chapter markdown files"
 
 [lib]
-name = "epub_splitter"
+name = "epub_chapter_splitter"
 path = "src/lib.rs"
 
 [[bin]]
-name = "epub-splitter"
+name = "epub-chapter-splitter"
 path = "src/main.rs"
 
 [dependencies]

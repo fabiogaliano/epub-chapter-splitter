@@ -1,4 +1,4 @@
-//! EPUB Splitter - Extract chapters from EPUB files as Markdown
+//! EPUB Chapter Splitter - Extract chapters from EPUB files as Markdown
 //!
 //! This library provides functionality to parse EPUB 2.0 and 3.0 files,
 //! extract their table of contents, and convert chapters to Markdown.
@@ -6,7 +6,7 @@
 //! # Example
 //!
 //! ```no_run
-//! use epub_splitter::EpubSplitter;
+//! use epub_chapter_splitter::EpubSplitter;
 //! use std::path::Path;
 //!
 //! let mut splitter = EpubSplitter::new("book.epub").unwrap();

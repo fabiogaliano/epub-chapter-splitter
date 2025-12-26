@@ -1,9 +1,9 @@
 use clap::Parser;
-use epub_splitter::EpubSplitter;
+use epub_chapter_splitter::EpubSplitter;
 use std::path::PathBuf;
 
 #[derive(Parser, Debug)]
-#[command(name = "epub-splitter")]
+#[command(name = "epub-chapter-splitter")]
 #[command(about = "Split EPUB files into individual chapter markdown files")]
 #[command(version)]
 struct Args {

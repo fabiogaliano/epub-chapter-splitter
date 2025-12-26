@@ -333,7 +333,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "epub-splitter"
+name = "epub-chapter-splitter"
 version = "0.1.0"
 dependencies = [
  "clap",
